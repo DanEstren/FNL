@@ -1,0 +1,7 @@
+SpeechRecognition==3.8.1
+pyttsx3==2.90
+wikipedia==1.4.0
+geopy==2.4.0
+pyaudio==0.2.11        # atenção: precisa de wheel/instalação do SO
+playsound==1.2.2
+requests==2.31.0
